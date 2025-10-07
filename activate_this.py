@@ -176,7 +176,7 @@ class HybridPlantDetector:
         return model
 
     def train_classifier(self, data_dir, epochs=30, batch_size=32):
-        """Обучение классификатора - ИСПРАВЛЕННАЯ ВЕРСИЯ"""
+        """Обучение классификатора"""
         images, labels = self.create_classification_dataset(data_dir)
 
         # проверяем минимальное количество изображений
